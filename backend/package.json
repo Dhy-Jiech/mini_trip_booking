@@ -1,0 +1,15 @@
+{
+  "name": "mini-trip-booking-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RESTful API cho hệ thống Mini Trip Booking viết bằng Node.js thuần và SQLite",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/__tests__/*.test.js"
+  }
+}
+
